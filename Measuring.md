@@ -1,6 +1,6 @@
 # Measuring
 
-![Graph view](https://github.com/hg0mv/swrnext/blob/main/docs/screenshot-graph.png?raw=true)
+![Graph view](https://github.com/hg0mv/SWR-Next/blob/main/screenshot-graph.png)
 
 ## The screen
 
