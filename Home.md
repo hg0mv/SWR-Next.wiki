@@ -6,7 +6,7 @@ SWR Next steps across a band, sends a short low-power carrier at every point, re
 
 > **SWR Next transmits.** Please read [[Safety]] before the first sweep.
 
-![Graph view](screenshot-graph.png)
+![Graph view](https://github.com/hg0mv/SWR-Next/blob/main/screenshot-graph.png)
 
 ## Where to start
 
