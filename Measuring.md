@@ -1,6 +1,6 @@
 # Measuring
 
-![Graph view](https://github.com/hg0mv/SWR-Next/blob/main/screenshot-graph.png)
+![Graph view](https://github.com/hg0mv/SWR-Next/blob/main/docs/screenshot-graph.png?raw=true)
 
 ## The screen
 
@@ -30,7 +30,7 @@ Select a band and press **Measure**. The curve is drawn point by point. The prev
 
 **All bands** measures every band in turn and then opens the **Summary**:
 
-![Summary view](https://github.com/hg0mv/swrnext/blob/main/docs/screenshot-summary.png?raw=true)
+![Summary view](https://github.com/hg0mv/SWR-Next/blob/main/docs/screenshot-summary.png?raw=true)
 
 | Column | Meaning |
 |---|---|

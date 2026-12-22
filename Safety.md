@@ -5,7 +5,7 @@ SWR Next **transmits** with your radio. You are responsible for every transmissi
 ## What the program sends
 
 - A short carrier on every measuring point, by default **5 W in FM** (`power=`, `mode=`).
-- One carrier lasts at most **2 seconds**; after that TX is switched off whatever happens.
+- One carrier lasts at most **2 seconds**. With the built-in FT-891 CAT a separate timer switches TX off even while the window is stalled, and the program reads back that the radio stopped. If it cannot confirm that, it warns you: **switch the radio off**. With Hamlib the time limit is checked by the main loop only. (Version 0.5.1-beta or newer.)
 - 41 points per band by default (`points=`), with a pause between them.
 
 ## Before a sweep
